@@ -21,11 +21,12 @@ To maximize determinism and minimize operational risk, the proposed architecture
 This architecture reduces variability and ensures predictable results even when AI is involved.
 
 == High-Level Architecture ==
-<pre>
-Input Sources → Single AI Agent → Logic Apps Workflow Engine → LOB Systems
-                        ↓                    ↑
-               Observability Layer     Human Review (optional)
-</pre>
+
+The following diagram illustrates the high‑level pattern used in OPERS:
+
+[[File:arch.jpg|800px|center|OPERS High‑Level Architecture]]
+
+----
 
 == Component Responsibilities ==
 
