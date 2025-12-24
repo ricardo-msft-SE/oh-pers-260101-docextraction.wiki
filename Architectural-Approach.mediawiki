@@ -24,7 +24,7 @@ This architecture reduces variability and ensures predictable results even when 
 
 The following diagram illustrates the high‑level pattern used in OPERS:
 
-[[File:arch.jpg|800px|center|OPERS High‑Level Architecture]]
+[[File:blob/main/arch.jpg|800px|center|OPERS High‑Level Architecture]]
 
 ----
 
